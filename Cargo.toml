@@ -1,0 +1,13 @@
+[package]
+name = "bls"
+version = "0.1.0"
+edition = "2021"
+description = "Read and write Blockland .bls save files."
+repository = "https://github.com/kmschr/bls"
+readme = "README.md"
+keywords = ["blockland", "save", "parser", "game"]
+categories = ["encoding", "parser-implementations"]
+license = "MIT"
+
+[dependencies]
+# zero dependencies by design
